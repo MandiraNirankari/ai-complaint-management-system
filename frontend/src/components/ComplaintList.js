@@ -20,7 +20,7 @@ function ComplaintList() {
         try {
 
             const response = await axios.get(
-                "http://localhost:5000/api/complaints"
+                "https://ai-complaint-management-system-ssv3.onrender.com/api/complaints"
             );
 
             setComplaints(response.data);
@@ -39,7 +39,7 @@ function ComplaintList() {
         try {
 
             await axios.put(
-                `http://localhost:5000/api/complaints/${id}`,
+                `https://ai-complaint-management-system-ssv3.onrender.com/api/complaints/${id}`,
                 {
                     status: "Resolved"
                 }
@@ -63,7 +63,7 @@ function ComplaintList() {
         try {
 
             const response = await axios.get(
-                `http://localhost:5000/api/complaints/search?location=${location}`
+                `https://ai-complaint-management-system-ssv3.onrender.com/api/complaints/search?location=${location}`
             );
 
             setComplaints(response.data);

@@ -15,7 +15,7 @@ function ComplaintAnalysis() {
         try {
 
             const response = await axios.post(
-                "http://localhost:5000/api/complaints/ai/analyze",
+                "https://ai-complaint-management-system-ssv3.onrender.com/api/complaints/ai/analyze",
                 {
                     title,
                     description,
@@ -76,7 +76,9 @@ function ComplaintAnalysis() {
 
             <h2>AI Response</h2>
 
-            <p>{aiResponse}</p>
+            <div className="ai-response">
+                <p>{aiResponse}</p>
+            </div>
 
         </div>
 
